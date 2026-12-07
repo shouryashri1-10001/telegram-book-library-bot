@@ -1,0 +1,19 @@
+BOOK LIBRARY BOT v1.2 — TRANGER CLOUD SETUP
+
+1. Upload this ZIP (under 20 MB).
+2. Extract it if Tranger asks for an archive. The folder containing bot.py is the app root.
+3. Open .env and replace:
+   BOT_TOKEN=PASTE_YOUR_BOTFATHER_TOKEN_HERE
+   OWNER_ID=PASTE_YOUR_TELEGRAM_NUMERIC_ID_HERE
+4. Install dependencies:
+   pip install -r requirements.txt
+5. Start command:
+   python bot.py
+6. Keep the process running.
+
+IMPORTANT:
+- Never share your .env or BotFather token.
+- This bot stores book files in Telegram using Telegram file_id; the server stores only metadata/database.
+- Enable Group Privacy in @BotFather so normal group messages are ignored.
+- Commands are registered automatically at startup.
+- For the first test, use /start in private chat, then /library in your group.
